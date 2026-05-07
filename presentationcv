@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Mon CV</title>
+    <style>
+      body { font-family: Arial, sans-serif; margin: 40px; }
+      h1 { color: #2E3A87; }
+      p { font-size: 18px; }
+    </style>
+</head>
+<body>
+    <h1>Mael Maizieres</h1>
+    <p>Saint-André</p>
+    <h2>Joueur de foot professionel</h2>
+    <p>Ancien jouer de l'équipe de france, recrute a c'est debut au Réal Madrid puis au PSG.</p>
+</body>
+</html>
+
